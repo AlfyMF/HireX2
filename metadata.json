@@ -1,0 +1,5 @@
+{
+  "name": "HireX Job Requisition Portal",
+  "description": "A comprehensive portal for HR teams to create, review, and manage job requisitions from start to finish. It features a multi-step creation form, a filterable dashboard, and user profile management.",
+  "requestFramePermissions": []
+}
